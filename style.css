@@ -1,0 +1,201 @@
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Manrope", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(210, 46%, 95%);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 750px;
+    height: auto;
+    /* padding: 20px; */
+    margin: 30px;
+    /* gap: none; */
+}
+
+.first-section img {
+    width: 300px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+.second-section {
+    background-color: white;
+    height: 295px;
+    width: auto;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+
+.second-section h1 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    color: hsl(217, 19%, 35%);
+
+}
+
+.second-section p {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: hsl(214, 17%, 51%);
+}
+
+.author-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.info {
+    margin-right: auto;
+}
+
+.info h4 {
+    color: hsl(217, 19%, 35%);
+    font-size: 14px;
+}
+
+.info p {
+    color: hsl(214, 17%, 51%);
+    font-size: 12px;
+}
+
+.author-details img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.share {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: hsl(210, 46%, 95%);
+    flex-shrink: 0;
+}
+
+.share img {
+    width: 16px;
+    height: 16px;
+}
+
+.share ul {
+    display: none;
+    position: absolute;
+    bottom: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: hsl(217, 19%, 35%);
+    padding: 16px 20px;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    gap: 16px;
+    list-style: none;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+.share ul::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 8px solid hsl(217, 19%, 35%);
+}
+
+.share ul li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.share.active ul {
+    display: flex;
+}
+
+.share span {
+    color: hsl(214, 17%, 51%);
+}
+
+
+/* MOBILE DESIGN - Small phones */
+@media (min-width: 300px) and (max-width: 480px) {
+    .container {
+        width: 100%;
+        max-width: 375px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .first-section img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .second-section {
+        width: 290px;
+        height: auto;
+        padding: 10px;
+    }
+
+    .second-section h1 {
+        font-size: 18px;
+        margin-top: 20px;
+        font-weight: 800;
+        letter-spacing: -0.2px;
+        color: hsl(217, 19%, 35%);
+    }
+
+    .second-section p {
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.2;
+        color: hsl(214, 17%, 51%);
+    }
+
+    .author-info {
+        margin-top: 18px;
+    }
+
+    .info h4 {
+        color: hsl(217, 19%, 35%);
+        font-size: 16px;
+    }
+
+
+}
